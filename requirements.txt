@@ -1,0 +1,10 @@
+openai
+newsapi-python
+tweepy
+textblob
+slack_sdk
+pandas
+scikit-learn
+flask
+python-dotenv
+requests
